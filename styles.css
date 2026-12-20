@@ -1,0 +1,36 @@
+
+.background{
+    background-image: url("images/hiker.jpg");
+    block-size:50em;
+    justify-content: center;
+    width: 75%;
+    margin-left: 175px;
+    margin-top: -150px;
+
+}
+.card{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.card img{
+    width: 35%;
+    border-radius: 10px;
+    height: 300px;
+    width: 500px;
+}
+.text1 h1{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 200px;
+    font-weight: bold;
+    text-align: center;
+    color:blueviolet;
+}
+.welcome{
+    text-align: center;
+}
+.welcome h2{
+    color: #ff00ff;
+}
