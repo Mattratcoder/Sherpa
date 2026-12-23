@@ -58,3 +58,16 @@
 a{
     color:#ff00ff;
 }
+.sites{
+    
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding:20px;
+}
+.sites h2{
+    color:#ff00ff;
+}
